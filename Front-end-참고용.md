@@ -3,11 +3,11 @@
 * padding : 테두리와 content간의 간격
 * content : 엘리먼트 안에 포함되는 컨텐츠
 
-### M/P
+### Property
 * M : Margin
 * P : Padding
 
-### t , b , l , r ,x , y
+### Direction
 * t : top
 * b : bottom
 * l : left
@@ -15,7 +15,7 @@
 * x : x축 -> left , right
 * y : y축 -> top , bottom
 
-### 0, 1, 2, 3, 4, 5, auto
+### Size
 * 0 : 0
 * 1 : .25rem(font-size가 16px이면, 4px) 크기
 * 2 : .5rem(font-size가 16px이면, 8px) 크기
